@@ -1,0 +1,74 @@
+{
+  "app": {
+    "title": "Tender Explorer",
+    "subtitle": "Browse, filter, and track tenders across regions and categories",
+    "switchLang": "العربية"
+  },
+  "actions": {
+    "savedTenders": "Saved",
+    "save": "Save",
+    "saved": "Saved",
+    "resetFilters": "Reset filters",
+    "retry": "Retry",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "filters": {
+    "searchLabel": "Search by title",
+    "searchPlaceholder": "Search tender title...",
+    "category": "Category",
+    "status": "Status",
+    "region": "Region",
+    "sort": "Sort by deadline",
+    "allCategories": "All categories",
+    "allStatuses": "All statuses",
+    "allRegions": "All regions"
+  },
+  "sort": {
+    "soonest": "Soonest deadline",
+    "latest": "Latest deadline"
+  },
+  "categories": {
+    "it": "IT",
+    "construction": "Construction",
+    "healthcare": "Healthcare",
+    "consulting": "Consulting",
+    "maintenance": "Maintenance",
+    "supplies": "Supplies"
+  },
+  "statuses": {
+    "open": "Open",
+    "closing_soon": "Closing Soon",
+    "closed": "Closed",
+    "awarded": "Awarded"
+  },
+  "regions": {
+    "riyadh": "Riyadh",
+    "makkah": "Makkah",
+    "eastern": "Eastern Province",
+    "madinah": "Madinah",
+    "qassim": "Qassim",
+    "asir": "Asir"
+  },
+  "card": {
+    "agency": "Agency",
+    "estimatedValue": "Estimated Value",
+    "publishedAt": "Published",
+    "deadline": "Deadline"
+  },
+  "chart": {
+    "title": "Tenders by Category",
+    "countLabel": "Tenders count"
+  },
+  "pagination": {
+    "pageOf": "Page {{page}} of {{totalPages}}",
+    "totalResults": "Matching tenders: {{total}}"
+  },
+  "states": {
+    "loading": "Loading tenders...",
+    "emptyTitle": "No matching tenders found",
+    "emptyDescription": "Try adjusting your search query or resetting the active filters.",
+    "errorTitle": "Failed to load tenders",
+    "errorDescription": "Something went wrong while fetching tenders. Please try again."
+  }
+}

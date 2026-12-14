@@ -1,0 +1,74 @@
+{
+  "app": {
+    "title": "مستكشف المناقصات",
+    "subtitle": "منصة استعراض وفلترة المناقصات الحكومية والتجارية",
+    "switchLang": "English"
+  },
+  "actions": {
+    "savedTenders": "المحفوظة",
+    "save": "حفظ",
+    "saved": "محفوظة",
+    "resetFilters": "إعادة ضبط الفلاتر",
+    "retry": "إعادة المحاولة",
+    "previous": "السابق",
+    "next": "التالي"
+  },
+  "filters": {
+    "searchLabel": "بحث بالعنوان",
+    "searchPlaceholder": "ابحث بعنوان المناقصة...",
+    "category": "التصنيف",
+    "status": "الحالة",
+    "region": "المنطقة",
+    "sort": "الترتيب حسب الموعد النهائي",
+    "allCategories": "كل التصنيفات",
+    "allStatuses": "كل الحالات",
+    "allRegions": "كل المناطق"
+  },
+  "sort": {
+    "soonest": "الأقرب موعداً",
+    "latest": "الأبعد موعداً"
+  },
+  "categories": {
+    "it": "تقنية المعلومات",
+    "construction": "الإنشاءات",
+    "healthcare": "الرعاية الصحية",
+    "consulting": "الاستشارات",
+    "maintenance": "الصيانة",
+    "supplies": "التوريدات"
+  },
+  "statuses": {
+    "open": "مفتوحة",
+    "closing_soon": "تغلق قريباً",
+    "closed": "مغلقة",
+    "awarded": "تمت الترسية"
+  },
+  "regions": {
+    "riyadh": "الرياض",
+    "makkah": "مكة المكرمة",
+    "eastern": "المنطقة الشرقية",
+    "madinah": "المدينة المنورة",
+    "qassim": "القصيم",
+    "asir": "عسير"
+  },
+  "card": {
+    "agency": "الجهة",
+    "estimatedValue": "القيمة التقديرية",
+    "publishedAt": "تاريخ النشر",
+    "deadline": "الموعد النهائي"
+  },
+  "chart": {
+    "title": "توزيع المناقصات حسب التصنيف",
+    "countLabel": "عدد المناقصات"
+  },
+  "pagination": {
+    "pageOf": "صفحة {{page}} من {{totalPages}}",
+    "totalResults": "عدد المناقصات المطابقة: {{total}}"
+  },
+  "states": {
+    "loading": "جاري تحميل المناقصات...",
+    "emptyTitle": "لا توجد مناقصات مطابقة",
+    "emptyDescription": "جرّب تغيير كلمات البحث أو إعادة ضبط الفلاتر الحالية.",
+    "errorTitle": "تعذر تحميل المناقصات",
+    "errorDescription": "حدث خطأ أثناء الاتصال بالخادم. يرجى المحاولة مرة أخرى."
+  }
+}
