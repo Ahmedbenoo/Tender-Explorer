@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "TND-1001",
+    "title": {
+      "ar": "توريد أجهزة حاسب آلي - المدينة المنورة",
+      "en": "Supply of computers - Madinah"
+    },
+    "agency": {
+      "ar": "جامعة المدينة",
+      "en": "City University"
+    },
+    "category": "it",
+    "region": "madinah",
+    "status": "closed",
+    "publishedAt": "2026-10-18",
+    "deadline": "2026-11-22",
+    "estimatedValue": 14645000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن جامعة المدينة عن طرح منافسة توريد أجهزة حاسب آلي في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City University invites bids for supply of computers in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1002",
+    "title": {
+      "ar": "إنشاء مدرسة ابتدائية - المدينة المنورة",
+      "en": "Construction of a primary school - Madinah"
+    },
+    "agency": {
+      "ar": "وزارة الشؤون البلدية والقروية",
+      "en": "Ministry of Municipal and Rural Affairs"
+    },
+    "category": "construction",
+    "region": "madinah",
+    "status": "awarded",
+    "publishedAt": "2026-09-08",
+    "deadline": "2026-10-30",
+    "estimatedValue": 56983000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الشؤون البلدية والقروية عن طرح منافسة إنشاء مدرسة ابتدائية في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Municipal and Rural Affairs invites bids for construction of a primary school in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1003",
+    "title": {
+      "ar": "توريد أجهزة طبية - مكة المكرمة",
+      "en": "Supply of medical equipment - Makkah"
+    },
+    "agency": {
+      "ar": "وزارة الصحة",
+      "en": "Ministry of Health"
+    },
+    "category": "healthcare",
+    "region": "makkah",
+    "status": "awarded",
+    "publishedAt": "2026-11-07",
+    "deadline": "2026-12-01",
+    "estimatedValue": 21842000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الصحة عن طرح منافسة توريد أجهزة طبية في مكة المكرمة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Health invites bids for supply of medical equipment in Makkah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1004",
+    "title": {
+      "ar": "إعداد الخطة الاستراتيجية - القصيم",
+      "en": "Strategic plan preparation - Qassim"
+    },
+    "agency": {
+      "ar": "وزارة التعليم",
+      "en": "Ministry of Education"
+    },
+    "category": "consulting",
+    "region": "qassim",
+    "status": "open",
+    "publishedAt": "2026-12-08",
+    "deadline": "2027-01-02",
+    "estimatedValue": 5203000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة التعليم عن طرح منافسة إعداد الخطة الاستراتيجية في القصيم. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Education invites bids for strategic plan preparation in Qassim. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1005",
+    "title": {
+      "ar": "صيانة أنظمة التكييف - المنطقة الشرقية",
+      "en": "HVAC maintenance - Eastern Province"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "maintenance",
+    "region": "eastern",
+    "status": "closed",
+    "publishedAt": "2026-10-29",
+    "deadline": "2026-11-18",
+    "estimatedValue": 19873000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة صيانة أنظمة التكييف في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for hvac maintenance in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1006",
+    "title": {
+      "ar": "توريد مركبات - القصيم",
+      "en": "Supply of vehicles - Qassim"
+    },
+    "agency": {
+      "ar": "المؤسسة العامة للمياه",
+      "en": "General Water Corporation"
+    },
+    "category": "supplies",
+    "region": "qassim",
+    "status": "open",
+    "publishedAt": "2026-12-24",
+    "deadline": "2027-02-06",
+    "estimatedValue": 2819000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن المؤسسة العامة للمياه عن طرح منافسة توريد مركبات في القصيم. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "General Water Corporation invites bids for supply of vehicles in Qassim. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1007",
+    "title": {
+      "ar": "تطوير بوابة إلكترونية - مكة المكرمة",
+      "en": "Development of a web portal - Makkah"
+    },
+    "agency": {
+      "ar": "وزارة النقل",
+      "en": "Ministry of Transport"
+    },
+    "category": "it",
+    "region": "makkah",
+    "status": "open",
+    "publishedAt": "2026-12-15",
+    "deadline": "2027-01-18",
+    "estimatedValue": 1076000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة النقل عن طرح منافسة تطوير بوابة إلكترونية في مكة المكرمة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Transport invites bids for development of a web portal in Makkah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1008",
+    "title": {
+      "ar": "إنشاء مدرسة ابتدائية - الرياض",
+      "en": "Construction of a primary school - Riyadh"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "construction",
+    "region": "riyadh",
+    "status": "closed",
+    "publishedAt": "2026-11-05",
+    "deadline": "2026-12-02",
+    "estimatedValue": 118451000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة إنشاء مدرسة ابتدائية في الرياض. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for construction of a primary school in Riyadh. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1009",
+    "title": {
+      "ar": "توريد أدوية ومستلزمات - الرياض",
+      "en": "Supply of medicines and consumables - Riyadh"
+    },
+    "agency": {
+      "ar": "أمانة المنطقة",
+      "en": "Regional Municipality"
+    },
+    "category": "healthcare",
+    "region": "riyadh",
+    "status": "closing_soon",
+    "publishedAt": "2026-10-31",
+    "deadline": "2026-12-18",
+    "estimatedValue": 8283000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن أمانة المنطقة عن طرح منافسة توريد أدوية ومستلزمات في الرياض. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Regional Municipality invites bids for supply of medicines and consumables in Riyadh. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1010",
+    "title": {
+      "ar": "استشارات التحول الرقمي - عسير",
+      "en": "Digital transformation consulting - Asir"
+    },
+    "agency": {
+      "ar": "وزارة الصحة",
+      "en": "Ministry of Health"
+    },
+    "category": "consulting",
+    "region": "asir",
+    "status": "open",
+    "publishedAt": "2026-12-20",
+    "deadline": "2027-01-24",
+    "estimatedValue": 2746000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الصحة عن طرح منافسة استشارات التحول الرقمي في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Health invites bids for digital transformation consulting in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1011",
+    "title": {
+      "ar": "صيانة المصاعد - مكة المكرمة",
+      "en": "Elevator maintenance - Makkah"
+    },
+    "agency": {
+      "ar": "مستشفى الملك فهد التخصصي",
+      "en": "Specialist Hospital"
+    },
+    "category": "maintenance",
+    "region": "makkah",
+    "status": "open",
+    "publishedAt": "2027-01-19",
+    "deadline": "2027-02-11",
+    "estimatedValue": 1079000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن مستشفى الملك فهد التخصصي عن طرح منافسة صيانة المصاعد في مكة المكرمة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Specialist Hospital invites bids for elevator maintenance in Makkah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1012",
+    "title": {
+      "ar": "توريد أثاث مكتبي - المدينة المنورة",
+      "en": "Supply of office furniture - Madinah"
+    },
+    "agency": {
+      "ar": "وزارة النقل",
+      "en": "Ministry of Transport"
+    },
+    "category": "supplies",
+    "region": "madinah",
+    "status": "awarded",
+    "publishedAt": "2026-10-11",
+    "deadline": "2026-11-20",
+    "estimatedValue": 918000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة النقل عن طرح منافسة توريد أثاث مكتبي في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Transport invites bids for supply of office furniture in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1013",
+    "title": {
+      "ar": "تطبيق جوال لخدمة المستفيدين - المنطقة الشرقية",
+      "en": "Mobile app for beneficiary services - Eastern Province"
+    },
+    "agency": {
+      "ar": "جامعة المدينة",
+      "en": "City University"
+    },
+    "category": "it",
+    "region": "eastern",
+    "status": "awarded",
+    "publishedAt": "2026-10-07",
+    "deadline": "2026-11-22",
+    "estimatedValue": 7156000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن جامعة المدينة عن طرح منافسة تطبيق جوال لخدمة المستفيدين في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City University invites bids for mobile app for beneficiary services in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1014",
+    "title": {
+      "ar": "سفلتة طرق داخلية - عسير",
+      "en": "Asphalting of internal roads - Asir"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "construction",
+    "region": "asir",
+    "status": "open",
+    "publishedAt": "2027-02-05",
+    "deadline": "2027-03-09",
+    "estimatedValue": 96331000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة سفلتة طرق داخلية في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for asphalting of internal roads in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1015",
+    "title": {
+      "ar": "تجهيز غرف عمليات - القصيم",
+      "en": "Fit-out of operating rooms - Qassim"
+    },
+    "agency": {
+      "ar": "المؤسسة العامة للمياه",
+      "en": "General Water Corporation"
+    },
+    "category": "healthcare",
+    "region": "qassim",
+    "status": "open",
+    "publishedAt": "2027-01-05",
+    "deadline": "2027-02-15",
+    "estimatedValue": 12988000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن المؤسسة العامة للمياه عن طرح منافسة تجهيز غرف عمليات في القصيم. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "General Water Corporation invites bids for fit-out of operating rooms in Qassim. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1016",
+    "title": {
+      "ar": "استشارات التحول الرقمي - مكة المكرمة",
+      "en": "Digital transformation consulting - Makkah"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "consulting",
+    "region": "makkah",
+    "status": "open",
+    "publishedAt": "2026-11-22",
+    "deadline": "2027-01-07",
+    "estimatedValue": 565000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة استشارات التحول الرقمي في مكة المكرمة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for digital transformation consulting in Makkah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1017",
+    "title": {
+      "ar": "صيانة أنظمة التكييف - المنطقة الشرقية",
+      "en": "HVAC maintenance - Eastern Province"
+    },
+    "agency": {
+      "ar": "وزارة التعليم",
+      "en": "Ministry of Education"
+    },
+    "category": "maintenance",
+    "region": "eastern",
+    "status": "open",
+    "publishedAt": "2026-12-23",
+    "deadline": "2027-01-27",
+    "estimatedValue": 9214000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة التعليم عن طرح منافسة صيانة أنظمة التكييف في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Education invites bids for hvac maintenance in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1018",
+    "title": {
+      "ar": "توريد مركبات - الرياض",
+      "en": "Supply of vehicles - Riyadh"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "supplies",
+    "region": "riyadh",
+    "status": "closed",
+    "publishedAt": "2026-10-21",
+    "deadline": "2026-11-26",
+    "estimatedValue": 2989000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة توريد مركبات في الرياض. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for supply of vehicles in Riyadh. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1019",
+    "title": {
+      "ar": "تشغيل مركز البيانات - عسير",
+      "en": "Data center operations - Asir"
+    },
+    "agency": {
+      "ar": "وزارة التعليم",
+      "en": "Ministry of Education"
+    },
+    "category": "it",
+    "region": "asir",
+    "status": "open",
+    "publishedAt": "2026-11-02",
+    "deadline": "2026-12-24",
+    "estimatedValue": 8131000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة التعليم عن طرح منافسة تشغيل مركز البيانات في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Education invites bids for data center operations in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1020",
+    "title": {
+      "ar": "إنشاء مبنى إداري - المنطقة الشرقية",
+      "en": "Construction of an administrative building - Eastern Province"
+    },
+    "agency": {
+      "ar": "وزارة الصحة",
+      "en": "Ministry of Health"
+    },
+    "category": "construction",
+    "region": "eastern",
+    "status": "open",
+    "publishedAt": "2027-01-08",
+    "deadline": "2027-02-12",
+    "estimatedValue": 13769000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الصحة عن طرح منافسة إنشاء مبنى إداري في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Health invites bids for construction of an administrative building in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1021",
+    "title": {
+      "ar": "توريد أدوية ومستلزمات - المنطقة الشرقية",
+      "en": "Supply of medicines and consumables - Eastern Province"
+    },
+    "agency": {
+      "ar": "وزارة الشؤون البلدية والقروية",
+      "en": "Ministry of Municipal and Rural Affairs"
+    },
+    "category": "healthcare",
+    "region": "eastern",
+    "status": "awarded",
+    "publishedAt": "2026-11-08",
+    "deadline": "2026-12-10",
+    "estimatedValue": 8964000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الشؤون البلدية والقروية عن طرح منافسة توريد أدوية ومستلزمات في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Municipal and Rural Affairs invites bids for supply of medicines and consumables in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1022",
+    "title": {
+      "ar": "دراسة جدوى اقتصادية - عسير",
+      "en": "Economic feasibility study - Asir"
+    },
+    "agency": {
+      "ar": "وزارة الصحة",
+      "en": "Ministry of Health"
+    },
+    "category": "consulting",
+    "region": "asir",
+    "status": "open",
+    "publishedAt": "2026-12-12",
+    "deadline": "2027-01-21",
+    "estimatedValue": 4750000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الصحة عن طرح منافسة دراسة جدوى اقتصادية في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Health invites bids for economic feasibility study in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1023",
+    "title": {
+      "ar": "صيانة وتشغيل المباني - المنطقة الشرقية",
+      "en": "Building operation and maintenance - Eastern Province"
+    },
+    "agency": {
+      "ar": "وزارة الشؤون البلدية والقروية",
+      "en": "Ministry of Municipal and Rural Affairs"
+    },
+    "category": "maintenance",
+    "region": "eastern",
+    "status": "awarded",
+    "publishedAt": "2026-11-01",
+    "deadline": "2026-11-27",
+    "estimatedValue": 14652000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الشؤون البلدية والقروية عن طرح منافسة صيانة وتشغيل المباني في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Municipal and Rural Affairs invites bids for building operation and maintenance in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1024",
+    "title": {
+      "ar": "توريد زي موحد - المدينة المنورة",
+      "en": "Supply of uniforms - Madinah"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "supplies",
+    "region": "madinah",
+    "status": "closed",
+    "publishedAt": "2026-11-06",
+    "deadline": "2026-12-07",
+    "estimatedValue": 3327000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة توريد زي موحد في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for supply of uniforms in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1025",
+    "title": {
+      "ar": "ترخيص برمجيات مكتبية - مكة المكرمة",
+      "en": "Office software licensing - Makkah"
+    },
+    "agency": {
+      "ar": "وزارة النقل",
+      "en": "Ministry of Transport"
+    },
+    "category": "it",
+    "region": "makkah",
+    "status": "closed",
+    "publishedAt": "2026-09-11",
+    "deadline": "2026-10-30",
+    "estimatedValue": 449000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة النقل عن طرح منافسة ترخيص برمجيات مكتبية في مكة المكرمة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Transport invites bids for office software licensing in Makkah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1026",
+    "title": {
+      "ar": "سفلتة طرق داخلية - المدينة المنورة",
+      "en": "Asphalting of internal roads - Madinah"
+    },
+    "agency": {
+      "ar": "وزارة الصحة",
+      "en": "Ministry of Health"
+    },
+    "category": "construction",
+    "region": "madinah",
+    "status": "open",
+    "publishedAt": "2026-12-27",
+    "deadline": "2027-02-21",
+    "estimatedValue": 115962000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الصحة عن طرح منافسة سفلتة طرق داخلية في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Health invites bids for asphalting of internal roads in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1027",
+    "title": {
+      "ar": "تجهيز غرف عمليات - مكة المكرمة",
+      "en": "Fit-out of operating rooms - Makkah"
+    },
+    "agency": {
+      "ar": "المؤسسة العامة للمياه",
+      "en": "General Water Corporation"
+    },
+    "category": "healthcare",
+    "region": "makkah",
+    "status": "awarded",
+    "publishedAt": "2026-09-19",
+    "deadline": "2026-11-12",
+    "estimatedValue": 39402000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن المؤسسة العامة للمياه عن طرح منافسة تجهيز غرف عمليات في مكة المكرمة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "General Water Corporation invites bids for fit-out of operating rooms in Makkah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1028",
+    "title": {
+      "ar": "استشارات التحول الرقمي - المدينة المنورة",
+      "en": "Digital transformation consulting - Madinah"
+    },
+    "agency": {
+      "ar": "هيئة البيئة الوطنية",
+      "en": "National Environment Authority"
+    },
+    "category": "consulting",
+    "region": "madinah",
+    "status": "open",
+    "publishedAt": "2027-01-31",
+    "deadline": "2027-02-24",
+    "estimatedValue": 4144000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة البيئة الوطنية عن طرح منافسة استشارات التحول الرقمي في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "National Environment Authority invites bids for digital transformation consulting in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1029",
+    "title": {
+      "ar": "نظافة المرافق - عسير",
+      "en": "Facility cleaning - Asir"
+    },
+    "agency": {
+      "ar": "وزارة الصحة",
+      "en": "Ministry of Health"
+    },
+    "category": "maintenance",
+    "region": "asir",
+    "status": "awarded",
+    "publishedAt": "2026-11-17",
+    "deadline": "2026-12-08",
+    "estimatedValue": 3907000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الصحة عن طرح منافسة نظافة المرافق في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Health invites bids for facility cleaning in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1030",
+    "title": {
+      "ar": "توريد زي موحد - الرياض",
+      "en": "Supply of uniforms - Riyadh"
+    },
+    "agency": {
+      "ar": "جامعة المدينة",
+      "en": "City University"
+    },
+    "category": "supplies",
+    "region": "riyadh",
+    "status": "closed",
+    "publishedAt": "2026-10-23",
+    "deadline": "2026-11-20",
+    "estimatedValue": 5989000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن جامعة المدينة عن طرح منافسة توريد زي موحد في الرياض. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City University invites bids for supply of uniforms in Riyadh. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1031",
+    "title": {
+      "ar": "ترخيص برمجيات مكتبية - عسير",
+      "en": "Office software licensing - Asir"
+    },
+    "agency": {
+      "ar": "المؤسسة العامة للمياه",
+      "en": "General Water Corporation"
+    },
+    "category": "it",
+    "region": "asir",
+    "status": "closing_soon",
+    "publishedAt": "2026-11-05",
+    "deadline": "2026-12-20",
+    "estimatedValue": 14077000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن المؤسسة العامة للمياه عن طرح منافسة ترخيص برمجيات مكتبية في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "General Water Corporation invites bids for office software licensing in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1032",
+    "title": {
+      "ar": "سفلتة طرق داخلية - المنطقة الشرقية",
+      "en": "Asphalting of internal roads - Eastern Province"
+    },
+    "agency": {
+      "ar": "وزارة التعليم",
+      "en": "Ministry of Education"
+    },
+    "category": "construction",
+    "region": "eastern",
+    "status": "open",
+    "publishedAt": "2027-01-08",
+    "deadline": "2027-02-03",
+    "estimatedValue": 70766000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة التعليم عن طرح منافسة سفلتة طرق داخلية في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Education invites bids for asphalting of internal roads in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1033",
+    "title": {
+      "ar": "توريد أدوية ومستلزمات - المنطقة الشرقية",
+      "en": "Supply of medicines and consumables - Eastern Province"
+    },
+    "agency": {
+      "ar": "وزارة النقل",
+      "en": "Ministry of Transport"
+    },
+    "category": "healthcare",
+    "region": "eastern",
+    "status": "closed",
+    "publishedAt": "2026-09-25",
+    "deadline": "2026-11-16",
+    "estimatedValue": 26327000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة النقل عن طرح منافسة توريد أدوية ومستلزمات في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Transport invites bids for supply of medicines and consumables in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1034",
+    "title": {
+      "ar": "استشارات التحول الرقمي - الرياض",
+      "en": "Digital transformation consulting - Riyadh"
+    },
+    "agency": {
+      "ar": "هيئة البيئة الوطنية",
+      "en": "National Environment Authority"
+    },
+    "category": "consulting",
+    "region": "riyadh",
+    "status": "open",
+    "publishedAt": "2026-12-28",
+    "deadline": "2027-01-23",
+    "estimatedValue": 4851000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة البيئة الوطنية عن طرح منافسة استشارات التحول الرقمي في الرياض. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "National Environment Authority invites bids for digital transformation consulting in Riyadh. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1035",
+    "title": {
+      "ar": "صيانة وتشغيل المباني - الرياض",
+      "en": "Building operation and maintenance - Riyadh"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "maintenance",
+    "region": "riyadh",
+    "status": "open",
+    "publishedAt": "2026-12-05",
+    "deadline": "2027-02-01",
+    "estimatedValue": 10944000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة صيانة وتشغيل المباني في الرياض. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for building operation and maintenance in Riyadh. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1036",
+    "title": {
+      "ar": "توريد أثاث مكتبي - المدينة المنورة",
+      "en": "Supply of office furniture - Madinah"
+    },
+    "agency": {
+      "ar": "وزارة النقل",
+      "en": "Ministry of Transport"
+    },
+    "category": "supplies",
+    "region": "madinah",
+    "status": "open",
+    "publishedAt": "2026-11-23",
+    "deadline": "2026-12-27",
+    "estimatedValue": 3108000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة النقل عن طرح منافسة توريد أثاث مكتبي في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Transport invites bids for supply of office furniture in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1037",
+    "title": {
+      "ar": "تطبيق جوال لخدمة المستفيدين - عسير",
+      "en": "Mobile app for beneficiary services - Asir"
+    },
+    "agency": {
+      "ar": "أمانة المنطقة",
+      "en": "Regional Municipality"
+    },
+    "category": "it",
+    "region": "asir",
+    "status": "open",
+    "publishedAt": "2026-12-13",
+    "deadline": "2027-01-04",
+    "estimatedValue": 11075000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن أمانة المنطقة عن طرح منافسة تطبيق جوال لخدمة المستفيدين في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Regional Municipality invites bids for mobile app for beneficiary services in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1038",
+    "title": {
+      "ar": "سفلتة طرق داخلية - المدينة المنورة",
+      "en": "Asphalting of internal roads - Madinah"
+    },
+    "agency": {
+      "ar": "وزارة التعليم",
+      "en": "Ministry of Education"
+    },
+    "category": "construction",
+    "region": "madinah",
+    "status": "open",
+    "publishedAt": "2026-11-08",
+    "deadline": "2026-12-23",
+    "estimatedValue": 106119000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة التعليم عن طرح منافسة سفلتة طرق داخلية في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Education invites bids for asphalting of internal roads in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1039",
+    "title": {
+      "ar": "توريد أدوية ومستلزمات - عسير",
+      "en": "Supply of medicines and consumables - Asir"
+    },
+    "agency": {
+      "ar": "أمانة المنطقة",
+      "en": "Regional Municipality"
+    },
+    "category": "healthcare",
+    "region": "asir",
+    "status": "closing_soon",
+    "publishedAt": "2026-11-11",
+    "deadline": "2026-12-20",
+    "estimatedValue": 35582000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن أمانة المنطقة عن طرح منافسة توريد أدوية ومستلزمات في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Regional Municipality invites bids for supply of medicines and consumables in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1040",
+    "title": {
+      "ar": "دراسة جدوى اقتصادية - الرياض",
+      "en": "Economic feasibility study - Riyadh"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "consulting",
+    "region": "riyadh",
+    "status": "open",
+    "publishedAt": "2026-11-29",
+    "deadline": "2027-01-04",
+    "estimatedValue": 3357000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة دراسة جدوى اقتصادية في الرياض. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for economic feasibility study in Riyadh. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1041",
+    "title": {
+      "ar": "صيانة المصاعد - المدينة المنورة",
+      "en": "Elevator maintenance - Madinah"
+    },
+    "agency": {
+      "ar": "هيئة البيئة الوطنية",
+      "en": "National Environment Authority"
+    },
+    "category": "maintenance",
+    "region": "madinah",
+    "status": "awarded",
+    "publishedAt": "2026-09-13",
+    "deadline": "2026-11-02",
+    "estimatedValue": 19435000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة البيئة الوطنية عن طرح منافسة صيانة المصاعد في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "National Environment Authority invites bids for elevator maintenance in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1042",
+    "title": {
+      "ar": "توريد قرطاسية - الرياض",
+      "en": "Supply of stationery - Riyadh"
+    },
+    "agency": {
+      "ar": "هيئة تطوير المدن",
+      "en": "City Development Authority"
+    },
+    "category": "supplies",
+    "region": "riyadh",
+    "status": "open",
+    "publishedAt": "2027-01-11",
+    "deadline": "2027-03-10",
+    "estimatedValue": 3296000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن هيئة تطوير المدن عن طرح منافسة توريد قرطاسية في الرياض. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City Development Authority invites bids for supply of stationery in Riyadh. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1043",
+    "title": {
+      "ar": "تطوير بوابة إلكترونية - عسير",
+      "en": "Development of a web portal - Asir"
+    },
+    "agency": {
+      "ar": "جامعة المدينة",
+      "en": "City University"
+    },
+    "category": "it",
+    "region": "asir",
+    "status": "closed",
+    "publishedAt": "2026-11-07",
+    "deadline": "2026-12-09",
+    "estimatedValue": 13963000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن جامعة المدينة عن طرح منافسة تطوير بوابة إلكترونية في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City University invites bids for development of a web portal in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1044",
+    "title": {
+      "ar": "إنشاء مدرسة ابتدائية - عسير",
+      "en": "Construction of a primary school - Asir"
+    },
+    "agency": {
+      "ar": "جامعة المدينة",
+      "en": "City University"
+    },
+    "category": "construction",
+    "region": "asir",
+    "status": "open",
+    "publishedAt": "2027-01-24",
+    "deadline": "2027-02-18",
+    "estimatedValue": 59657000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن جامعة المدينة عن طرح منافسة إنشاء مدرسة ابتدائية في عسير. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City University invites bids for construction of a primary school in Asir. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1045",
+    "title": {
+      "ar": "توريد أجهزة طبية - مكة المكرمة",
+      "en": "Supply of medical equipment - Makkah"
+    },
+    "agency": {
+      "ar": "وزارة الشؤون البلدية والقروية",
+      "en": "Ministry of Municipal and Rural Affairs"
+    },
+    "category": "healthcare",
+    "region": "makkah",
+    "status": "closing_soon",
+    "publishedAt": "2026-10-29",
+    "deadline": "2026-12-17",
+    "estimatedValue": 29159000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الشؤون البلدية والقروية عن طرح منافسة توريد أجهزة طبية في مكة المكرمة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Municipal and Rural Affairs invites bids for supply of medical equipment in Makkah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1046",
+    "title": {
+      "ar": "دراسة جدوى اقتصادية - المنطقة الشرقية",
+      "en": "Economic feasibility study - Eastern Province"
+    },
+    "agency": {
+      "ar": "جامعة المدينة",
+      "en": "City University"
+    },
+    "category": "consulting",
+    "region": "eastern",
+    "status": "open",
+    "publishedAt": "2026-12-07",
+    "deadline": "2027-01-15",
+    "estimatedValue": 4846000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن جامعة المدينة عن طرح منافسة دراسة جدوى اقتصادية في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "City University invites bids for economic feasibility study in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1047",
+    "title": {
+      "ar": "نظافة المرافق - مكة المكرمة",
+      "en": "Facility cleaning - Makkah"
+    },
+    "agency": {
+      "ar": "وزارة الشؤون البلدية والقروية",
+      "en": "Ministry of Municipal and Rural Affairs"
+    },
+    "category": "maintenance",
+    "region": "makkah",
+    "status": "open",
+    "publishedAt": "2026-12-22",
+    "deadline": "2027-01-20",
+    "estimatedValue": 7916000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الشؤون البلدية والقروية عن طرح منافسة نظافة المرافق في مكة المكرمة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Municipal and Rural Affairs invites bids for facility cleaning in Makkah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1048",
+    "title": {
+      "ar": "توريد أثاث مكتبي - المدينة المنورة",
+      "en": "Supply of office furniture - Madinah"
+    },
+    "agency": {
+      "ar": "وزارة الصحة",
+      "en": "Ministry of Health"
+    },
+    "category": "supplies",
+    "region": "madinah",
+    "status": "open",
+    "publishedAt": "2026-12-09",
+    "deadline": "2027-01-12",
+    "estimatedValue": 1088000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة الصحة عن طرح منافسة توريد أثاث مكتبي في المدينة المنورة. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Health invites bids for supply of office furniture in Madinah. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1049",
+    "title": {
+      "ar": "ترخيص برمجيات مكتبية - المنطقة الشرقية",
+      "en": "Office software licensing - Eastern Province"
+    },
+    "agency": {
+      "ar": "وزارة النقل",
+      "en": "Ministry of Transport"
+    },
+    "category": "it",
+    "region": "eastern",
+    "status": "open",
+    "publishedAt": "2027-02-09",
+    "deadline": "2027-03-02",
+    "estimatedValue": 1729000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن وزارة النقل عن طرح منافسة ترخيص برمجيات مكتبية في المنطقة الشرقية. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Ministry of Transport invites bids for office software licensing in Eastern Province. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  },
+  {
+    "id": "TND-1050",
+    "title": {
+      "ar": "سفلتة طرق داخلية - القصيم",
+      "en": "Asphalting of internal roads - Qassim"
+    },
+    "agency": {
+      "ar": "مستشفى الملك فهد التخصصي",
+      "en": "Specialist Hospital"
+    },
+    "category": "construction",
+    "region": "qassim",
+    "status": "open",
+    "publishedAt": "2026-12-11",
+    "deadline": "2026-12-31",
+    "estimatedValue": 95952000,
+    "currency": "SAR",
+    "description": {
+      "ar": "تعلن مستشفى الملك فهد التخصصي عن طرح منافسة سفلتة طرق داخلية في القصيم. يشمل نطاق العمل التوريد والتنفيذ وفق الشروط والمواصفات المرفقة. هذه بيانات وهمية لأغراض الاختبار فقط.",
+      "en": "Specialist Hospital invites bids for asphalting of internal roads in Qassim. The scope covers delivery and execution according to the attached terms and specifications. This is fictional data for testing only."
+    }
+  }
+]
