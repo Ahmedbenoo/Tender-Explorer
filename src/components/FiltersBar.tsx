@@ -87,7 +87,7 @@ export function FiltersBar({
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
             placeholder={t('filters.searchPlaceholder')}
-            className="mt-auto w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-none placeholder:text-slate-400 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
+            className="mt-auto w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-none placeholder:text-slate-400 focus:border-slate-300 focus:outline-none focus:ring-0"
           />
         </div>
 
@@ -105,7 +105,7 @@ export function FiltersBar({
             onChange={(e) =>
               onCategoryChange(e.target.value as Category | 'all')
             }
-            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
+            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-slate-300 focus:outline-none focus:ring-0"
           >
             <option value="all">{t('filters.allCategories')}</option>
             {CATEGORIES.map((cat) => (
@@ -130,7 +130,7 @@ export function FiltersBar({
             onChange={(e) =>
               onStatusChange(e.target.value as TenderStatus | 'all')
             }
-            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
+            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-slate-300 focus:outline-none focus:ring-0"
           >
             <option value="all">{t('filters.allStatuses')}</option>
             {STATUSES.map((st) => (
@@ -155,7 +155,7 @@ export function FiltersBar({
             onChange={(e) =>
               onRegionChange(e.target.value as Region | 'all')
             }
-            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
+            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-slate-300 focus:outline-none focus:ring-0"
           >
             <option value="all">{t('filters.allRegions')}</option>
             {REGIONS.map((reg) => (
@@ -178,7 +178,7 @@ export function FiltersBar({
             id="tender-sort"
             value={sort}
             onChange={(e) => onSortChange(e.target.value as SortOrder)}
-            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
+            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-slate-300 focus:outline-none focus:ring-0"
           >
             <option value="soonest">{t('sort.soonest')}</option>
             <option value="latest">{t('sort.latest')}</option>
