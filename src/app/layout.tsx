@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, IBM_Plex_Sans_Arabic } from "next/font/google";
+import { Cairo, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { I18nProvider } from "@/context/I18nContext"
 
@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 
-const ibmPlexArabic = IBM_Plex_Sans_Arabic({
-  variable: "--font-ibm-plex-arabic",
+const cairo = Cairo({
+  variable: "--font-arabic",
   subsets: ["arabic"],
   weight: ["400", "500", "600", "700"],
 });
@@ -31,9 +31,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="ar"
       dir="rtl"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} ${ibmPlexArabic.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${cairo.variable} h-full antialiased`}
     >
-      <body className="min-h-full overflow-x-hidden flex flex-col">
+      <body className="flex min-h-full min-w-0 flex-col">
         <I18nProvider>{children}</I18nProvider>
       </body>
     </html>

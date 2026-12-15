@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tender Explorer
+
+A bilingual (**Arabic / English**) web application built with **Next.js (App Router)** and **TypeScript** that allows companies to browse government tenders, filter and sort opportunities, save tenders of interest, and view category analytics—with full **RTL/LTR** layout mirroring.
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies:
+   ```bash
+   npm install
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2. Run the development server:
+   ```bash
+   npm run dev
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Open the app:
+   Navigate to http://localhost:3000/tenders (or http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Libraries & Technical Choices
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Next.js (App Router) & TypeScript: Chosen for structured routing (/tenders), server-side route handlers (GET /api/tenders), and end-to-end type safety across tender models, query filters, and API responses.
 
-## Learn More
+Tailwind CSS: Used for rapid, consistent utility-first styling and responsive layouts from 360px mobile screens up to desktop, without relying on any pre-built admin/dashboard template.
 
-To learn more about Next.js, take a look at the following resources:
+Custom I18n Context + Intl APIs (locales/ar.json, locales/en.json): Keeps every UI string in translation files with zero hard-coded interface text, defaults to Arabic with instant switching to English, mirrors the entire layout (dir="rtl" / dir="ltr"), and formats numbers, currencies (SAR), and dates per locale.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Chart.js & react-chartjs-2: Used to render a responsive bar chart of tender counts per category that dynamically reflects active search, filter, and saved-only states while adapting to RTL/LTR direction and localized number formatting.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+├── data/
+│   └── tenders.json                 # Mock dataset (50 fictional tenders)
+├── locales/
+│   ├── ar.json                      # Arabic translations (default)
+│   └── en.json                      # English translations
+└── src/
+    ├── app/
+    │   ├── api/tenders/route.ts     # GET /api/tenders (search, filters, sort, pagination)
+    │   ├── tenders/page.tsx         # Tender list route (/tenders)
+    │   ├── page.tsx                 # Root entry route
+    │   └── layout.tsx               # Root layout & I18nProvider wrapper
+    ├── components/
+    │   ├── Header.tsx               # Sticky header with saved counter & language switcher
+    │   ├── FiltersBar.tsx           # Title search, category/status/region filters & deadline sort
+    │   ├── CategoryChart.tsx        # Chart.js category breakdown synced with active filters
+    │   ├── TenderCard.tsx           # Localized tender card with save/unsave toggle
+    │   └── Pagination.tsx           # 10-items-per-page navigation
+    ├── context/
+    │   └── I18nContext.tsx          # Locale state, RTL/LTR direction & Intl formatters
+    └── types/
+        └── tender.ts                # Shared TypeScript interfaces & types
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Approximate Time Spent
+
+ 6–8 hours total across API route implementation, localization & RTL/LTR layout mirroring, responsive UI components, Chart.js integration, edge-case states (loading, empty, error with retry), and documentation.

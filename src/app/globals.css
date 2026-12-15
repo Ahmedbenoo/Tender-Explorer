@@ -9,7 +9,15 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-ibm-plex-arabic), var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  --color-accent: #0a1629;
+  --color-accent-hover: #152538;
+  --color-saved: #136acb;
+  --color-saved-hover: #0f5bb3;
+  --color-accent-soft: #e8eaee;
+  --color-accent-line: #d0d5dc;
+  --color-brand-teal: #137f82;
+  --color-brand-teal-hover: #0f686b;
+  --font-sans: var(--font-arabic), var(--font-geist-sans), Arial, Helvetica, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
@@ -20,9 +28,28 @@
   }
 }
 
+/* clip blocks sideways overflow without creating a scrollport, so sticky can track the viewport */
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
-  overflow-x: hidden;
+}
+
+/* Keep native selects inside their grid cell, and inset the arrow from the edge */
+select {
+  max-width: 100%;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%230A1629' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.5 10 12.5 15 7.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 1rem 1rem;
+  background-position: right 0.75rem center;
+}
+
+html[dir='rtl'] select {
+  background-position: left 0.75rem center;
 }

@@ -42,8 +42,8 @@ export function CategoryChart({ categoryCounts }: CategoryChartProps) {
       {
         label: t('chart.countLabel'),
         data: values,
-        backgroundColor: '#2563eb',
-        hoverBackgroundColor: '#1d4ed8',
+        backgroundColor: '#1396ED',
+        hoverBackgroundColor: '#0E84D0',
         borderRadius: 6,
         maxBarThickness: 28,
       },
@@ -85,12 +85,12 @@ export function CategoryChart({ categoryCounts }: CategoryChartProps) {
       y: {
         position: dir === 'rtl' ? 'right' : 'left',
         ticks: {
-          color: '#1e293b',
+          color: '#0A1629',
           font: {
             size: 12,
             family:
               locale === 'ar'
-                ? 'var(--font-ibm-plex-arabic), sans-serif'
+                ? 'var(--font-arabic), sans-serif'
                 : 'var(--font-geist-sans), sans-serif',
           },
         },
@@ -105,10 +105,10 @@ export function CategoryChart({ categoryCounts }: CategoryChartProps) {
     <section
       key={`${locale}-${dir}`}
       aria-label={t('chart.title')}
-      className="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5"
+      className="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5"
     >
-      <div className="mb-4 flex items-center justify-between gap-2">
-        <h2 className="text-base font-bold text-slate-900">
+      <div className="mb-4 flex min-w-0 flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
+        <h2 className="min-w-0 text-base font-bold leading-snug text-slate-900">
           {t('chart.title')}
         </h2>
         <span className="shrink-0 text-xs font-medium text-slate-500">
@@ -116,7 +116,7 @@ export function CategoryChart({ categoryCounts }: CategoryChartProps) {
         </span>
       </div>
 
-      <div className="relative h-64 w-full">
+      <div className="relative h-64 w-full min-w-0 overflow-hidden">
         <Bar data={chartData} options={options} />
       </div>
     </section>

@@ -70,14 +70,14 @@ export function FiltersBar({
   return (
     <section
       aria-label={t('filters.searchLabel')}
-      className="rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5"
+      className="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5"
     >
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-6">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-6">
         {/* البحث بالعنوان */}
-        <div className="lg:col-span-2">
+        <div className="col-span-2 flex min-w-0 flex-col lg:col-span-2">
           <label
             htmlFor="tender-search"
-            className="mb-1.5 block text-xs font-semibold text-slate-700"
+            className="mb-1.5 block text-xs font-semibold leading-snug text-slate-700"
           >
             {t('filters.searchLabel')}
           </label>
@@ -87,15 +87,15 @@ export function FiltersBar({
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
             placeholder={t('filters.searchPlaceholder')}
-            className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none"
+            className="mt-auto w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-none placeholder:text-slate-400 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
           />
         </div>
 
         {/* التصنيف */}
-        <div>
+        <div className="flex min-w-0 flex-col">
           <label
             htmlFor="tender-category"
-            className="mb-1.5 block text-xs font-semibold text-slate-700"
+            className="mb-1.5 block text-xs font-semibold leading-snug text-slate-700"
           >
             {t('filters.category')}
           </label>
@@ -105,7 +105,7 @@ export function FiltersBar({
             onChange={(e) =>
               onCategoryChange(e.target.value as Category | 'all')
             }
-            className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-500 focus:outline-none"
+            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
           >
             <option value="all">{t('filters.allCategories')}</option>
             {CATEGORIES.map((cat) => (
@@ -117,10 +117,10 @@ export function FiltersBar({
         </div>
 
         {/* الحالة */}
-        <div>
+        <div className="flex min-w-0 flex-col">
           <label
             htmlFor="tender-status"
-            className="mb-1.5 block text-xs font-semibold text-slate-700"
+            className="mb-1.5 block text-xs font-semibold leading-snug text-slate-700"
           >
             {t('filters.status')}
           </label>
@@ -130,7 +130,7 @@ export function FiltersBar({
             onChange={(e) =>
               onStatusChange(e.target.value as TenderStatus | 'all')
             }
-            className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-500 focus:outline-none"
+            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
           >
             <option value="all">{t('filters.allStatuses')}</option>
             {STATUSES.map((st) => (
@@ -142,10 +142,10 @@ export function FiltersBar({
         </div>
 
         {/* المنطقة */}
-        <div>
+        <div className="flex min-w-0 flex-col">
           <label
             htmlFor="tender-region"
-            className="mb-1.5 block text-xs font-semibold text-slate-700"
+            className="mb-1.5 block text-xs font-semibold leading-snug text-slate-700"
           >
             {t('filters.region')}
           </label>
@@ -155,7 +155,7 @@ export function FiltersBar({
             onChange={(e) =>
               onRegionChange(e.target.value as Region | 'all')
             }
-            className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-500 focus:outline-none"
+            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
           >
             <option value="all">{t('filters.allRegions')}</option>
             {REGIONS.map((reg) => (
@@ -167,10 +167,10 @@ export function FiltersBar({
         </div>
 
         {/* الترتيب حسب الموعد النهائي */}
-        <div>
+        <div className="flex min-w-0 flex-col">
           <label
             htmlFor="tender-sort"
-            className="mb-1.5 block text-xs font-semibold text-slate-700"
+            className="mb-1.5 block text-xs font-semibold leading-snug text-slate-700"
           >
             {t('filters.sort')}
           </label>
@@ -178,7 +178,7 @@ export function FiltersBar({
             id="tender-sort"
             value={sort}
             onChange={(e) => onSortChange(e.target.value as SortOrder)}
-            className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-500 focus:outline-none"
+            className="mt-auto w-full min-w-0 max-w-full rounded-lg border border-slate-300 bg-white py-2 ps-3 pe-9 text-sm text-slate-900 focus:border-brand-teal focus:outline-none focus:ring-2 focus:ring-brand-teal/25"
           >
             <option value="soonest">{t('sort.soonest')}</option>
             <option value="latest">{t('sort.latest')}</option>

@@ -220,14 +220,14 @@ export default function HomePage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen w-full min-w-0 bg-slate-50 text-slate-900">
       <Header
         savedOnly={savedOnly}
         savedCount={savedIds.length}
         onToggleSavedOnly={handleToggleSavedOnly}
       />
 
-      <main className="mx-auto max-w-7xl space-y-6 px-4 py-6 sm:px-6 lg:px-8">
+      <main className="mx-auto w-full min-w-0 max-w-7xl space-y-5 px-4 py-5 sm:space-y-6 sm:px-6 sm:py-6 lg:px-8 lg:py-8">
         <FiltersBar
           searchQuery={searchInput}
           category={category}
@@ -242,21 +242,21 @@ export default function HomePage() {
           onResetFilters={handleResetFilters}
         />
 
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <div className="grid grid-cols-1 items-start gap-5 sm:gap-6 lg:grid-cols-12">
           {/* العمود الجانبي: الرسم البياني حسب التصنيف */}
-          <aside className="lg:col-span-4">
+          <aside className="min-w-0 lg:col-span-4">
             <CategoryChart categoryCounts={categoryCounts} />
           </aside>
 
           {/* العمود الرئيسي: قائمة المناقصات وحالاتها */}
-          <section className="space-y-4 lg:col-span-8">
+          <section className="min-w-0 space-y-4 lg:col-span-8">
             {isLoading ? (
               <div
                 role="status"
                 aria-live="polite"
-                className="flex min-h-[260px] flex-col items-center justify-center rounded-xl border border-slate-200 bg-white p-8 text-center"
+                className="flex min-h-[260px] w-full min-w-0 flex-col items-center justify-center rounded-xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8"
               >
-                <div className="h-8 w-8 animate-spin rounded-full border-4 border-slate-200 border-t-blue-600" />
+                <div className="h-8 w-8 animate-spin rounded-full border-4 border-slate-200 border-t-accent" />
                 <p className="mt-3 text-sm font-medium text-slate-600">
                   {t('states.loading')}
                 </p>
@@ -264,7 +264,7 @@ export default function HomePage() {
             ) : error ? (
               <div
                 role="alert"
-                className="flex min-h-[260px] flex-col items-center justify-center rounded-xl border border-red-200 bg-white p-8 text-center"
+                className="flex min-h-[260px] w-full min-w-0 flex-col items-center justify-center rounded-xl border border-red-200 bg-white p-6 text-center shadow-sm sm:p-8"
               >
                 <h2 className="text-base font-bold text-red-700">
                   {t('states.errorTitle')}
@@ -275,13 +275,13 @@ export default function HomePage() {
                 <button
                   type="button"
                   onClick={handleRetry}
-                  className="mt-4 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-700 cursor-pointer"
+                  className="mt-4 rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-hover cursor-pointer"
                 >
                   {t('actions.retry')}
                 </button>
               </div>
             ) : tenders.length === 0 ? (
-              <div className="flex min-h-[260px] flex-col items-center justify-center rounded-xl border border-slate-200 bg-white p-8 text-center">
+              <div className="flex min-h-[260px] w-full min-w-0 flex-col items-center justify-center rounded-xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8">
                 <h2 className="text-base font-bold text-slate-900">
                   {t('states.emptyTitle')}
                 </h2>
@@ -298,7 +298,7 @@ export default function HomePage() {
               </div>
             ) : (
               <>
-                <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                <div className="grid grid-cols-1 items-stretch gap-4 md:grid-cols-2">
                   {tenders.map((tender) => (
                     <TenderCard
                       key={tender.id}
