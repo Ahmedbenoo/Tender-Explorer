@@ -61,6 +61,7 @@
     "countLabel": "Tenders count"
   },
   "pagination": {
+    "label": "Pagination",
     "pageOf": "Page {{page}} of {{totalPages}}",
     "totalResults": "Matching tenders: {{total}}"
   },

@@ -61,6 +61,7 @@
     "countLabel": "عدد المناقصات"
   },
   "pagination": {
+    "label": "ترقيم الصفحات",
     "pageOf": "صفحة {{page}} من {{totalPages}}",
     "totalResults": "عدد المناقصات المطابقة: {{total}}"
   },

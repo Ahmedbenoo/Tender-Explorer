@@ -34,7 +34,7 @@ export function Pagination({
 
   return (
     <nav
-      aria-label="Pagination"
+      aria-label={t('pagination.label')}
       className="flex min-w-0 flex-col items-stretch justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-sm sm:flex-row sm:items-center sm:gap-4 sm:px-5 sm:py-3.5"
     >
       <div className="flex min-w-0 flex-wrap items-center justify-center gap-x-3 gap-y-1 text-center text-xs text-slate-600 sm:justify-start sm:text-start sm:text-sm">

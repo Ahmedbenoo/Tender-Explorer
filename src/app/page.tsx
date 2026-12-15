@@ -1,51 +1,63 @@
 'use client';
 
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useRef, useState } from 'react';
+import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useI18n } from '@/context/I18nContext';
 import {
   Category,
   Region,
   Tender,
   TenderStatus,
+  TendersApiResponse,
 } from '@/types/tender';
+import { buildTenderHref, parseTenderQuery, TenderListQuery } from '@/lib/tender-query';
 import { Header } from '@/components/Header';
 import { FiltersBar, SortOrder } from '@/components/FiltersBar';
 import { CategoryChart } from '@/components/CategoryChart';
 import { TenderCard } from '@/components/TenderCard';
 import { Pagination } from '@/components/Pagination';
 
-interface TendersApiResponse {
-  data: Tender[];
-  meta: {
-    total: number;
-    page: number;
-    limit: number;
-    totalPages: number;
-    categoryCounts: Partial<Record<Category, number>>;
-  };
-}
-
 const SAVED_STORAGE_KEY = 'tender_explorer_saved_ids';
 const PAGE_LIMIT = 10;
 
 export default function HomePage() {
+  return (
+    <Suspense fallback={<ExplorerFallback />}>
+      <TendersExplorer />
+    </Suspense>
+  );
+}
+
+function ExplorerFallback() {
+  const { t } = useI18n();
+
+  return (
+    <div className="min-h-screen w-full min-w-0 bg-slate-50 text-slate-900">
+      <main className="mx-auto w-full min-w-0 max-w-7xl px-4 py-5 sm:px-6 sm:py-6 lg:px-8 lg:py-8">
+        <div
+          role="status"
+          aria-live="polite"
+          className="flex min-h-[260px] w-full min-w-0 flex-col items-center justify-center rounded-xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8"
+        >
+          <div className="h-8 w-8 animate-spin rounded-full border-4 border-slate-200 border-t-accent" />
+          <p className="mt-3 text-sm font-medium text-slate-600">{t('states.loading')}</p>
+        </div>
+      </main>
+    </div>
+  );
+}
+
+function TendersExplorer() {
   const { locale, t } = useI18n();
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const query = parseTenderQuery(searchParams);
 
-  // حالة البحث والفلاتر والترتيب والصفحة
-  const [searchInput, setSearchInput] = useState('');
-  const [debouncedSearch, setDebouncedSearch] = useState('');
-  const [category, setCategory] = useState<Category | 'all'>('all');
-  const [status, setStatus] = useState<TenderStatus | 'all'>('all');
-  const [region, setRegion] = useState<Region | 'all'>('all');
-  const [sort, setSort] = useState<SortOrder>('soonest');
-  const [page, setPage] = useState(1);
-
-  // حالة المناقصات المحفوظة
+  const [searchInput, setSearchInput] = useState(query.q);
   const [savedIds, setSavedIds] = useState<string[]>([]);
-  const [savedOnly, setSavedOnly] = useState(false);
   const [savedHydrated, setSavedHydrated] = useState(false);
 
-  // حالة بيانات الـ API
   const [tenders, setTenders] = useState<Tender[]>([]);
   const [total, setTotal] = useState(0);
   const [totalPages, setTotalPages] = useState(1);
@@ -56,7 +68,9 @@ export default function HomePage() {
   const [error, setError] = useState<string | null>(null);
   const [retryCounter, setRetryCounter] = useState(0);
 
-  // قراءة المناقصات المحفوظة من localStorage عند التحميل
+  const searchParamsRef = useRef(searchParams);
+  searchParamsRef.current = searchParams;
+
   useEffect(() => {
     try {
       const raw = window.localStorage.getItem(SAVED_STORAGE_KEY);
@@ -73,7 +87,6 @@ export default function HomePage() {
     }
   }, []);
 
-  // مزامنة المناقصات المحفوظة مع localStorage
   useEffect(() => {
     if (!savedHydrated) return;
     try {
@@ -83,17 +96,34 @@ export default function HomePage() {
     }
   }, [savedIds, savedHydrated]);
 
-  // تأخير البحث (Debounce) 300ms وإعادة الصفحة إلى 1
+  // رجوع المتصفح أو فتح رابط جاهز يحدّث صندوق البحث من العنوان
+  useEffect(() => {
+    setSearchInput(query.q);
+  }, [query.q]);
+
+  // البحث يتأخر 300ms قبل ما يتكتب في الرابط، من غير ما يمسح رقم الصفحة لو النص ما تغيّرش
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      setDebouncedSearch(searchInput);
-      setPage(1);
+      const current = parseTenderQuery(searchParamsRef.current);
+      const nextQ = searchInput.trim();
+      if (nextQ === current.q) return;
+
+      router.replace(
+        buildTenderHref(pathname, { ...current, q: nextQ, page: 1 }),
+        { scroll: false }
+      );
     }, 300);
 
     return () => window.clearTimeout(timer);
-  }, [searchInput]);
+  }, [searchInput, pathname, router]);
 
-  // جلب البيانات من GET /api/tenders
+  const replaceQuery = useCallback(
+    (next: TenderListQuery) => {
+      router.replace(buildTenderHref(pathname, next), { scroll: false });
+    },
+    [pathname, router]
+  );
+
   useEffect(() => {
     if (!savedHydrated) return;
 
@@ -106,23 +136,23 @@ export default function HomePage() {
       try {
         const params = new URLSearchParams();
         params.set('lang', locale);
-        params.set('page', String(page));
+        params.set('page', String(query.page));
         params.set('limit', String(PAGE_LIMIT));
-        params.set('sort', sort);
+        params.set('sort', query.sort);
 
-        if (debouncedSearch.trim()) {
-          params.set('q', debouncedSearch.trim());
+        if (query.q) {
+          params.set('q', query.q);
         }
-        if (category !== 'all') {
-          params.set('category', category);
+        if (query.category !== 'all') {
+          params.set('category', query.category);
         }
-        if (status !== 'all') {
-          params.set('status', status);
+        if (query.status !== 'all') {
+          params.set('status', query.status);
         }
-        if (region !== 'all') {
-          params.set('region', region);
+        if (query.region !== 'all') {
+          params.set('region', query.region);
         }
-        if (savedOnly) {
+        if (query.savedOnly) {
           params.set('savedOnly', 'true');
           params.set('savedIds', savedIds.join(','));
         }
@@ -136,11 +166,19 @@ export default function HomePage() {
         }
 
         const payload: TendersApiResponse = await response.json();
+        const responsePage = payload.meta?.page ?? query.page;
 
         setTenders(payload.data ?? []);
         setTotal(payload.meta?.total ?? 0);
         setTotalPages(payload.meta?.totalPages ?? 1);
         setCategoryCounts(payload.meta?.categoryCounts ?? {});
+
+        if (responsePage !== query.page) {
+          router.replace(
+            buildTenderHref(pathname, { ...query, page: responsePage }),
+            { scroll: false }
+          );
+        }
       } catch (err: unknown) {
         if (err instanceof Error && err.name === 'AbortError') {
           return;
@@ -158,17 +196,19 @@ export default function HomePage() {
     return () => controller.abort();
   }, [
     locale,
-    page,
-    debouncedSearch,
-    category,
-    status,
-    region,
-    sort,
-    savedOnly,
+    query.q,
+    query.category,
+    query.status,
+    query.region,
+    query.sort,
+    query.page,
+    query.savedOnly,
     savedIds,
     savedHydrated,
     retryCounter,
     t,
+    pathname,
+    router,
   ]);
 
   const handleToggleSave = useCallback((tenderId: string) => {
@@ -180,40 +220,49 @@ export default function HomePage() {
   }, []);
 
   const handleToggleSavedOnly = useCallback(() => {
-    setSavedOnly((prev) => !prev);
-    setPage(1);
-  }, []);
+    replaceQuery({ ...query, savedOnly: !query.savedOnly, page: 1 });
+  }, [query, replaceQuery]);
 
-  const handleCategoryChange = useCallback((value: Category | 'all') => {
-    setCategory(value);
-    setPage(1);
-  }, []);
+  const handleCategoryChange = useCallback(
+    (value: Category | 'all') => {
+      replaceQuery({ ...query, category: value, page: 1 });
+    },
+    [query, replaceQuery]
+  );
 
-  const handleStatusChange = useCallback((value: TenderStatus | 'all') => {
-    setStatus(value);
-    setPage(1);
-  }, []);
+  const handleStatusChange = useCallback(
+    (value: TenderStatus | 'all') => {
+      replaceQuery({ ...query, status: value, page: 1 });
+    },
+    [query, replaceQuery]
+  );
 
-  const handleRegionChange = useCallback((value: Region | 'all') => {
-    setRegion(value);
-    setPage(1);
-  }, []);
+  const handleRegionChange = useCallback(
+    (value: Region | 'all') => {
+      replaceQuery({ ...query, region: value, page: 1 });
+    },
+    [query, replaceQuery]
+  );
 
-  const handleSortChange = useCallback((value: SortOrder) => {
-    setSort(value);
-    setPage(1);
-  }, []);
+  const handleSortChange = useCallback(
+    (value: SortOrder) => {
+      replaceQuery({ ...query, sort: value, page: 1 });
+    },
+    [query, replaceQuery]
+  );
 
   const handleResetFilters = useCallback(() => {
     setSearchInput('');
-    setDebouncedSearch('');
-    setCategory('all');
-    setStatus('all');
-    setRegion('all');
-    setSort('soonest');
-    setSavedOnly(false);
-    setPage(1);
-  }, []);
+    replaceQuery({
+      q: '',
+      category: 'all',
+      status: 'all',
+      region: 'all',
+      sort: 'soonest',
+      page: 1,
+      savedOnly: false,
+    });
+  }, [replaceQuery]);
 
   const handleRetry = useCallback(() => {
     setRetryCounter((prev) => prev + 1);
@@ -222,7 +271,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen w-full min-w-0 bg-slate-50 text-slate-900">
       <Header
-        savedOnly={savedOnly}
+        savedOnly={query.savedOnly}
         savedCount={savedIds.length}
         onToggleSavedOnly={handleToggleSavedOnly}
       />
@@ -230,10 +279,10 @@ export default function HomePage() {
       <main className="mx-auto w-full min-w-0 max-w-7xl space-y-5 px-4 py-5 sm:space-y-6 sm:px-6 sm:py-6 lg:px-8 lg:py-8">
         <FiltersBar
           searchQuery={searchInput}
-          category={category}
-          status={status}
-          region={region}
-          sort={sort}
+          category={query.category}
+          status={query.status}
+          region={query.region}
+          sort={query.sort}
           onSearchChange={setSearchInput}
           onCategoryChange={handleCategoryChange}
           onStatusChange={handleStatusChange}
@@ -243,12 +292,10 @@ export default function HomePage() {
         />
 
         <div className="grid grid-cols-1 items-start gap-5 sm:gap-6 lg:grid-cols-12">
-          {/* العمود الجانبي: الرسم البياني حسب التصنيف */}
           <aside className="min-w-0 lg:col-span-4">
             <CategoryChart categoryCounts={categoryCounts} />
           </aside>
 
-          {/* العمود الرئيسي: قائمة المناقصات وحالاتها */}
           <section className="min-w-0 space-y-4 lg:col-span-8">
             {isLoading ? (
               <div
@@ -310,10 +357,10 @@ export default function HomePage() {
                 </div>
 
                 <Pagination
-                  page={page}
+                  page={query.page}
                   totalPages={totalPages}
                   total={total}
-                  onPageChange={setPage}
+                  onPageChange={(nextPage) => replaceQuery({ ...query, page: nextPage })}
                 />
               </>
             )}
